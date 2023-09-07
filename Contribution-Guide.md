@@ -15,7 +15,7 @@ If you want to contribute to the database then you came to the right place, I wi
 
 2. Unzip the file and rename it if you want (remove spaces if there are any)
 
-3. Open a terminal inside the main selfbot folder
+3. Open the terminal inside the main selfbot folder
 
 4. Install dependencies
 ```bash
@@ -32,8 +32,8 @@ pnpm start
 ```
 .
 ```
-> Prefix is what you put before the command and the commend is what actually runs the scrape. example of prefix: .start | .help 
-> The actually command: start, help
+> Prefix is what you put before the command and the command is what actually runs the scrape. example of how a prefix can look like: " ", ., !, ?, $, & |
+> The actual command: start, help, ".". (Anything you want it doesn't matter)
 
 This can be changed in the prefix value in line 2 inside the config file to whatever you want.
 Other than empty space this won't work (_Didn't test_).
